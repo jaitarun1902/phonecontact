@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-color: lightblue;
+            font-family: Arial;
+            padding: 20px
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            width: 250px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>My Phone Contact</h1>
+
+    <div class="card">
+        <h2>Contact Details</h2>
+        <p id="name"></p>
+        <p id="phone"></p>
+        <p id="school"></p>
+        <p id="city"></p>
+    </div>
+
+    <script>
+        // Create an object
+        var myContact = {
+            name: "Riya Sharma",
+            phone: "123-456-7890",
+            school: "Sunrise Academy",
+            city: "Mumbai"
+        };
+
+        // Display object properties
+        document.getElementById("name").innerHTML = myContact.name;
+
+        document.getElementById("phone").innerHTML = myContact.phone;
+
+        document.getElementById("school").innerHTML = myContact["school"];
+
+        document.getElementById("city").innerHTML = myContact["city"];        
+    </script>
+
+</body>
+
+</html>
